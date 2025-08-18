@@ -6,6 +6,9 @@ This is a simple music player application built with React and Vite. It allows u
 ![Vite](https://img.shields.io/badge/Vite-7.0.4-purple?style=for-the-badge&logo=vite)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4.1.11-38B2AC?style=for-the-badge&logo=tailwind-css)
 
+## For Demo, you may visit:
+https://rhombix-technologies-task-2.vercel.app/
+
 ## Features
 
 ### 🎨 **Core Functionality**
